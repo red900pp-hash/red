@@ -1,0 +1,4 @@
+curl -sS -X POST 'https://api.chatgpt.com/v1/workspace_agents/agtch_6b08780e03cc8191bf694ca4f57b185a/trigger' \
+  -H "Authorization: Bearer $AGENT_ACCESS_TOKEN" \
+  -H 'Content-Type: application/json' \
+  -d '{"input":"Hello world"}'
